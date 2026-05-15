@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+yfinance
+kaleido
+requests
+torch
+scikit-learn
+mplfinance
